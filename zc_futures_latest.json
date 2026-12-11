@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-11T16:55:31Z",
+  "collected_at": "2026-12-11T16:57:34Z",
   "source": "https://www.barchart.com/futures/quotes/ZC*0/futures-prices",
   "root": "ZC",
   "price_unit": "US cents per bushel (raw strings like 446-4 are eighths of a cent: 446.50)",
@@ -68,9 +68,9 @@
       "high": 449.5,
       "low": 442.5,
       "previous_close": 446.5,
-      "volume": 121131,
+      "volume": 121570,
       "open_interest": 862064,
-      "last_trade_time_utc": "2026-12-11T16:45:16Z",
+      "last_trade_time_utc": "2026-12-11T16:46:34Z",
       "has_options": true,
       "raw_strings": {
         "lastPrice": "446-2",
@@ -79,35 +79,35 @@
         "highPrice": "449-4",
         "lowPrice": "442-4",
         "previousPrice": "446-4",
-        "volume": "121,131",
+        "volume": "121,570",
         "openInterest": "862,064",
-        "tradeTime": "10:45 CT"
+        "tradeTime": "10:46 CT"
       }
     },
     {
       "symbol": "ZCK27",
       "contract": "ZCK27 (May '27)",
       "month": "May '27",
-      "last": 455.75,
-      "change": -0.75,
+      "last": 455.5,
+      "change": -1.0,
       "open": 456.25,
       "high": 459.0,
       "low": 452.5,
       "previous_close": 456.5,
-      "volume": 29059,
+      "volume": 29133,
       "open_interest": 286632,
-      "last_trade_time_utc": "2026-12-11T16:45:18Z",
+      "last_trade_time_utc": "2026-12-11T16:46:33Z",
       "has_options": true,
       "raw_strings": {
-        "lastPrice": "455-6",
-        "priceChange": "-0-6",
+        "lastPrice": "455-4",
+        "priceChange": "-1-0",
         "openPrice": "456-2",
         "highPrice": "459-0",
         "lowPrice": "452-4",
         "previousPrice": "456-4",
-        "volume": "29,059",
+        "volume": "29,133",
         "openInterest": "286,632",
-        "tradeTime": "10:45 CT"
+        "tradeTime": "10:46 CT"
       }
     },
     {
@@ -120,9 +120,9 @@
       "high": 466.5,
       "low": 460.25,
       "previous_close": 464.5,
-      "volume": 32734,
+      "volume": 32743,
       "open_interest": 314237,
-      "last_trade_time_utc": "2026-12-11T16:45:16Z",
+      "last_trade_time_utc": "2026-12-11T16:46:06Z",
       "has_options": true,
       "raw_strings": {
         "lastPrice": "463-0",
@@ -131,9 +131,9 @@
         "highPrice": "466-4",
         "lowPrice": "460-2",
         "previousPrice": "464-4",
-        "volume": "32,734",
+        "volume": "32,743",
         "openInterest": "314,237",
-        "tradeTime": "10:45 CT"
+        "tradeTime": "10:46 CT"
       }
     },
     {
@@ -146,9 +146,9 @@
       "high": 466.5,
       "low": 461.25,
       "previous_close": 464.75,
-      "volume": 16220,
+      "volume": 16223,
       "open_interest": 137240,
-      "last_trade_time_utc": "2026-12-11T16:45:15Z",
+      "last_trade_time_utc": "2026-12-11T16:45:25Z",
       "has_options": true,
       "raw_strings": {
         "lastPrice": "463-2",
@@ -157,7 +157,7 @@
         "highPrice": "466-4",
         "lowPrice": "461-2",
         "previousPrice": "464-6",
-        "volume": "16,220",
+        "volume": "16,223",
         "openInterest": "137,240",
         "tradeTime": "10:45 CT"
       }
@@ -166,24 +166,24 @@
       "symbol": "ZCZ27",
       "contract": "ZCZ27 (Dec '27)",
       "month": "Dec '27",
-      "last": 478.5,
-      "change": -1.5,
+      "last": 478.75,
+      "change": -1.25,
       "open": 479.75,
       "high": 481.5,
       "low": 476.5,
       "previous_close": 480.0,
-      "volume": 18654,
+      "volume": 18659,
       "open_interest": 188974,
-      "last_trade_time_utc": "2026-12-11T16:45:08Z",
+      "last_trade_time_utc": "2026-12-11T16:45:33Z",
       "has_options": true,
       "raw_strings": {
-        "lastPrice": "478-4",
-        "priceChange": "-1-4",
+        "lastPrice": "478-6",
+        "priceChange": "-1-2",
         "openPrice": "479-6",
         "highPrice": "481-4",
         "lowPrice": "476-4",
         "previousPrice": "480-0",
-        "volume": "18,654",
+        "volume": "18,659",
         "openInterest": "188,974",
         "tradeTime": "10:45 CT"
       }
