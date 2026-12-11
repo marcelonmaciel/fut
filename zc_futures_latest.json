@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-11T17:30:36Z",
+  "collected_at": "2026-12-11T17:31:24Z",
   "source": "https://www.barchart.com/futures/quotes/ZC*0/futures-prices",
   "root": "ZC",
   "price_unit": "US cents per bushel (raw strings like 446-4 are eighths of a cent: 446.50)",
@@ -62,78 +62,78 @@
       "symbol": "ZCH27",
       "contract": "ZCH27 (Mar '27)",
       "month": "Mar '27",
-      "last": 445.75,
-      "change": -0.75,
+      "last": 445.5,
+      "change": -1.0,
       "open": 446.5,
       "high": 449.5,
       "low": 442.5,
       "previous_close": 446.5,
-      "volume": 132977,
+      "volume": 133169,
       "open_interest": 862064,
-      "last_trade_time_utc": "2026-12-11T17:19:29Z",
+      "last_trade_time_utc": "2026-12-11T17:20:40Z",
       "has_options": true,
       "raw_strings": {
-        "lastPrice": "445-6",
-        "priceChange": "-0-6",
+        "lastPrice": "445-4",
+        "priceChange": "-1-0",
         "openPrice": "446-4",
         "highPrice": "449-4",
         "lowPrice": "442-4",
         "previousPrice": "446-4",
-        "volume": "132,977",
+        "volume": "133,169",
         "openInterest": "862,064",
-        "tradeTime": "11:19 CT"
+        "tradeTime": "11:20 CT"
       }
     },
     {
       "symbol": "ZCK27",
       "contract": "ZCK27 (May '27)",
       "month": "May '27",
-      "last": 455.25,
-      "change": -1.25,
+      "last": 455.0,
+      "change": -1.5,
       "open": 456.25,
       "high": 459.0,
       "low": 452.5,
       "previous_close": 456.5,
-      "volume": 33121,
+      "volume": 33220,
       "open_interest": 286632,
-      "last_trade_time_utc": "2026-12-11T17:19:31Z",
+      "last_trade_time_utc": "2026-12-11T17:20:22Z",
       "has_options": true,
       "raw_strings": {
-        "lastPrice": "455-2",
-        "priceChange": "-1-2",
+        "lastPrice": "455-0",
+        "priceChange": "-1-4",
         "openPrice": "456-2",
         "highPrice": "459-0",
         "lowPrice": "452-4",
         "previousPrice": "456-4",
-        "volume": "33,121",
+        "volume": "33,220",
         "openInterest": "286,632",
-        "tradeTime": "11:19 CT"
+        "tradeTime": "11:20 CT"
       }
     },
     {
       "symbol": "ZCN27",
       "contract": "ZCN27 (Jul '27)",
       "month": "Jul '27",
-      "last": 462.75,
-      "change": -1.75,
+      "last": 462.5,
+      "change": -2.0,
       "open": 464.5,
       "high": 466.5,
       "low": 460.25,
       "previous_close": 464.5,
-      "volume": 36810,
+      "volume": 37242,
       "open_interest": 314237,
-      "last_trade_time_utc": "2026-12-11T17:19:31Z",
+      "last_trade_time_utc": "2026-12-11T17:20:22Z",
       "has_options": true,
       "raw_strings": {
-        "lastPrice": "462-6",
-        "priceChange": "-1-6",
+        "lastPrice": "462-4",
+        "priceChange": "-2-0",
         "openPrice": "464-4",
         "highPrice": "466-4",
         "lowPrice": "460-2",
         "previousPrice": "464-4",
-        "volume": "36,810",
+        "volume": "37,242",
         "openInterest": "314,237",
-        "tradeTime": "11:19 CT"
+        "tradeTime": "11:20 CT"
       }
     },
     {
@@ -146,9 +146,9 @@
       "high": 466.5,
       "low": 461.25,
       "previous_close": 464.75,
-      "volume": 17735,
+      "volume": 18147,
       "open_interest": 137240,
-      "last_trade_time_utc": "2026-12-11T17:19:10Z",
+      "last_trade_time_utc": "2026-12-11T17:20:13Z",
       "has_options": true,
       "raw_strings": {
         "lastPrice": "462-6",
@@ -157,9 +157,9 @@
         "highPrice": "466-4",
         "lowPrice": "461-2",
         "previousPrice": "464-6",
-        "volume": "17,735",
+        "volume": "18,147",
         "openInterest": "137,240",
-        "tradeTime": "11:19 CT"
+        "tradeTime": "11:20 CT"
       }
     },
     {
@@ -172,9 +172,9 @@
       "high": 481.5,
       "low": 476.5,
       "previous_close": 480.0,
-      "volume": 20116,
+      "volume": 20200,
       "open_interest": 188974,
-      "last_trade_time_utc": "2026-12-11T17:18:54Z",
+      "last_trade_time_utc": "2026-12-11T17:20:22Z",
       "has_options": true,
       "raw_strings": {
         "lastPrice": "478-0",
@@ -183,9 +183,9 @@
         "highPrice": "481-4",
         "lowPrice": "476-4",
         "previousPrice": "480-0",
-        "volume": "20,116",
+        "volume": "20,200",
         "openInterest": "188,974",
-        "tradeTime": "11:18 CT"
+        "tradeTime": "11:20 CT"
       }
     },
     {
@@ -198,7 +198,7 @@
       "high": 494.5,
       "low": 490.0,
       "previous_close": 493.5,
-      "volume": 1907,
+      "volume": 1916,
       "open_interest": 24356,
       "last_trade_time_utc": "2026-12-11T17:12:22Z",
       "has_options": true,
@@ -209,7 +209,7 @@
         "highPrice": "494-4",
         "lowPrice": "490-0",
         "previousPrice": "493-4",
-        "volume": "1,907",
+        "volume": "1,916",
         "openInterest": "24,356",
         "tradeTime": "11:12 CT"
       }
@@ -250,7 +250,7 @@
       "high": 506.0,
       "low": 502.75,
       "previous_close": 505.0,
-      "volume": 147,
+      "volume": 150,
       "open_interest": 6372,
       "last_trade_time_utc": "2026-12-11T17:05:08Z",
       "has_options": true,
@@ -261,7 +261,7 @@
         "highPrice": "506-0",
         "lowPrice": "502-6",
         "previousPrice": "505-0",
-        "volume": "147",
+        "volume": "150",
         "openInterest": "6,372",
         "tradeTime": "11:05 CT"
       }
@@ -296,26 +296,26 @@
       "symbol": "ZCZ28",
       "contract": "ZCZ28 (Dec '28)",
       "month": "Dec '28",
-      "last": 490.75,
-      "change": -1.0,
+      "last": 490.5,
+      "change": -1.25,
       "open": 491.25,
       "high": 493.0,
       "low": 488.75,
       "previous_close": 491.75,
-      "volume": 116,
+      "volume": 120,
       "open_interest": 4522,
-      "last_trade_time_utc": "2026-12-11T17:16:11Z",
+      "last_trade_time_utc": "2026-12-11T17:20:14Z",
       "has_options": true,
       "raw_strings": {
-        "lastPrice": "490-6",
-        "priceChange": "-1-0",
+        "lastPrice": "490-4",
+        "priceChange": "-1-2",
         "openPrice": "491-2",
         "highPrice": "493-0",
         "lowPrice": "488-6",
         "previousPrice": "491-6",
-        "volume": "116",
+        "volume": "120",
         "openInterest": "4,522",
-        "tradeTime": "11:16 CT"
+        "tradeTime": "11:20 CT"
       }
     },
     {
